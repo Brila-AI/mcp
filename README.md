@@ -198,6 +198,14 @@ Join [Discord](https://discord.gg/uQ97scyNTX).
 
 ---
 
+## License
+
+The files in this repository are licensed under [Apache-2.0](LICENSE). The license covers these files only. The
+Brila MCP server itself and the content it returns are not part of this license. They stay under the Brila
+[terms](https://brila.ai/terms-and-conditions) and [privacy policy](https://brila.ai/privacy-policy).
+
+---
+
 ## Credits
 
 © Brila. Terms, privacy and support links are on [brila.ai](https://brila.ai).
