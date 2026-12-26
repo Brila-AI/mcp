@@ -123,7 +123,7 @@ A workflow tool does several API calls and returns one result.
 | `get_generation` | Check the status of a generation by id: `queue`, `processing`, `ready` or `failed`. It answers at once. |
 | `list_sites` | List your published sites. |
 | `get_site` | Get a site overview: live URL, business, publish status and domain status. |
-| `delete_site` | Take a site down. |
+| `delete_site` | Take a site down. It takes the name, the URL and the id of the site, and deletes only if they match. |
 | `export_site` | Get the content of a site as Markdown, HTML or JSON. |
 | `list_sections` | List the parts of a site that you can edit. |
 | `get_section` | Read one editable part of a site. |
@@ -143,6 +143,10 @@ A workflow tool does several API calls and returns one result.
 | `create_subscription_checkout` | Start a subscription purchase. It returns a payment link that you open in a browser. |
 
 `delete_site`, `remove_domain` and `delete_upload` are marked destructive. All other writes are not.
+
+In Claude Code (2.1.199 or later), every `delete_site` call also asks you for approval. A `claude -p` run has no
+dialog, so it refuses the call. For a script, delete a site through the [Brila public API](https://developers.brila.ai).
+This approval is specific to Claude Code: do not rely on it in other clients.
 
 ---
 
